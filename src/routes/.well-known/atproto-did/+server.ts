@@ -4,5 +4,9 @@ import type { RequestHandler } from "./$types";
 
 export const GET: RequestHandler = () =>
   new Response(PUBLIC_ATPROTO_DID ?? "", {
-    headers: { "Content-Type": "text/plain" },
+    headers: {
+      "Content-Type": "text/plain",
+      // Public data: let browser clients on other origins resolve the handle.
+      "Access-Control-Allow-Origin": "*",
+    },
   });
