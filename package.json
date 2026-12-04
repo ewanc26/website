@@ -39,7 +39,7 @@
     "vite": "^8.3.8"
   },
   "dependencies": {
-    "@atproto/lex": "^0.3.15",
+    "@atproto/lex": "^0.6.1",
     "@atproto/oauth-client-browser": "^0.5.15",
     "@bsky/sdk": "^1.5.3",
     "@ewanc26/atproto": "^0.2.14",
