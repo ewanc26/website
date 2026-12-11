@@ -17,6 +17,7 @@
   import ThreeToast from "#lib/components/ostara-eggs/ThreeToast.svelte";
   import BlogArchiveEggs from "#lib/components/ostara-eggs/BlogArchiveEggs.svelte";
   import HeritageEggs from "#lib/components/ostara-eggs/HeritageEggs.svelte";
+  import SupportNotice from "#lib/components/SupportNotice.svelte";
 
   let { data, children } = $props();
 
@@ -87,6 +88,7 @@
 <ThreeToast />
 <BlogArchiveEggs />
 <HeritageEggs />
+<SupportNotice />
 
 <!-- Shared SVG filters, kept for .text-outline consumers. -->
 <svg class="svg-defs" aria-hidden="true" focusable="false">
