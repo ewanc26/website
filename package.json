@@ -15,7 +15,8 @@
     "test:blog": "node --experimental-strip-types --test src/lib/utils/tags.test.ts",
     "test:popfeed": "node --experimental-strip-types --test src/lib/services/atproto/popfeedShelves.test.ts",
     "test:profile-links": "node --experimental-strip-types --test src/lib/utils/profileLinkLabels.test.ts",
-    "audit:site": "node scripts/audit-site.mjs"
+    "audit:site": "node scripts/audit-site.mjs",
+    "test:support": "node --experimental-strip-types --test src/lib/support-notice.test.ts"
   },
   "imports": {
     "#lib/*": "./src/lib/*"
