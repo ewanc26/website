@@ -17,6 +17,7 @@
   import LeafletButton from "./LeafletButton.svelte";
   import LeafletBskyPost from "./LeafletBskyPost.svelte";
   import LeafletDrawing from "./LeafletDrawing.svelte";
+  import LeafletTable from "./LeafletTable.svelte";
   import LeafletBlocks from "./LeafletBlocks.svelte";
   import Pentacle from "#lib/components/icons/Pentacle.svelte";
   import Triskele from "#lib/components/icons/Triskele.svelte";
@@ -319,6 +320,8 @@
       <LeafletCode plaintext={(inner.plaintext as string) ?? ""} language={inner.language as string | undefined} />
     {:else if type === B("math")}
       <LeafletMath tex={(inner.tex as string) ?? ""} />
+    {:else if type === B("table")}
+      <LeafletTable block={inner} {footnoteNumbers} />
     {:else if type === B("horizontalRule")}
       <div class="leaflet-hr-wrap">
         <hr class="leaflet-hr" />

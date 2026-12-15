@@ -124,6 +124,45 @@
     margin: var(--space-md) 0;
   }
 
+  /* ── Table ──────────────────────────────────────────────────── */
+
+  .leaflet-table-wrap {
+    overflow-x: auto;
+    margin: var(--space-md) 0;
+  }
+
+  .leaflet-table {
+    width: 100%;
+    min-width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95em;
+  }
+
+  .leaflet-table th,
+  .leaflet-table td {
+    padding: var(--space-xs) var(--space-sm);
+    vertical-align: top;
+    min-width: 6ch;
+  }
+
+  .leaflet-table th {
+    font-weight: 700;
+    border-bottom: 2px solid var(--ink);
+  }
+
+  .leaflet-table.bordered th,
+  .leaflet-table.bordered td {
+    border: 1px solid var(--ink);
+  }
+
+  .leaflet-table.striped tbody tr.odd {
+    background-color: color-mix(in srgb, var(--ink) 6%, transparent);
+  }
+
+  .leaflet-table-left { text-align: left; }
+  .leaflet-table-center { text-align: center; }
+  .leaflet-table-right { text-align: right; }
+
   /* ── Horizontal rule ────────────────────────────────────────── */
 
   .leaflet-hr {
