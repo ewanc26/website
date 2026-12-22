@@ -8,6 +8,7 @@
   import Header from "#lib/components/Header.svelte";
   import NavProgress from "#lib/components/NavProgress.svelte";
   import Colophon from "#lib/components/Colophon.svelte";
+  import WebringNav from "#lib/components/WebringNav.svelte";
   import BacklinkAvatars from "#lib/components/BacklinkAvatars.svelte";
   import SeasonalThemeUpdater from "#lib/components/SeasonalThemeUpdater.svelte";
   import AmbianceEngine from "#lib/components/AmbianceEngine.svelte";
@@ -107,4 +108,5 @@
 {#if page.status !== 404}
   <div class="wrap backlinks"><BacklinkAvatars targets={backlinks} /></div>
 {/if}
+<WebringNav />
 <Colophon almanac={data.almanac} siteInfo={data.siteInfo} />
