@@ -24,20 +24,20 @@
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
     "@sveltejs/adapter-vercel": "^7.0.5",
-    "@sveltejs/kit": "^3.5.2",
+    "@sveltejs/kit": "^3.5.3",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@tailwindcss/vite": "^4.3.1",
     "@types/chroma-js": "^3.1.2",
     "@types/mdast": "^4.0.4",
     "@types/node": "^26.6.12",
-    "playwright": "^1.66.0",
+    "playwright": "^1.66.1",
     "prettier": "3.10.3",
     "prettier-plugin-svelte": "^4.2.0",
-    "svelte": "^5.61.0",
-    "svelte-check": "^4.8.0",
+    "svelte": "^5.63.0",
+    "svelte-check": "^4.8.1",
     "tailwindcss": "^4.3.1",
     "typescript": "^6.0.3",
-    "vite": "^8.4.2"
+    "vite": "^8.4.4"
   },
   "dependencies": {
     "@atproto/lex": "^0.6.1",
