@@ -80,6 +80,18 @@
   </div>
 
   <div class="cols thunk" style="--i:1">
+    <h2>Honours</h2>
+    <ul class="shelf">
+      <li>
+        <a href="https://openuk.uk/honours/" rel="noopener">
+          <span class="shelf-name">OpenUK 2027 New Year Honours List</span><span class="shelf-meta">2027<ArrowUpRight /></span>
+          <p class="shelf-note">Named on the list for open source software. I’m looking for a junior backend role, remote.</p>
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <div class="cols thunk" style="--i:2">
     <h2>Skills</h2>
     <div>
       {#if grouped.size === 0}<p class="empty">Skills could not be loaded just now.</p>{/if}
@@ -94,7 +106,7 @@
     </div>
   </div>
 
-  <div class="cols thunk" style="--i:2">
+  <div class="cols thunk" style="--i:3">
     <h2>Education</h2>
     {#if education.length === 0}
       <p class="empty">Education could not be loaded just now.</p>
@@ -111,7 +123,7 @@
     {/if}
   </div>
 
-  <div class="cols thunk" style="--i:3">
+  <div class="cols thunk" style="--i:4">
     <h2>Works</h2>
     {#if projects.length === 0}
       <p class="empty">Projects could not be loaded just now.</p>
@@ -129,7 +141,7 @@
     {/if}
   </div>
 
-  <div class="cols thunk" style="--i:4">
+  <div class="cols thunk" style="--i:5">
     <h2>Tongues</h2>
     {#if languages.length === 0}
       <p class="empty">Languages could not be loaded just now.</p>
@@ -142,7 +154,7 @@
     {/if}
   </div>
 
-  <div class="cols thunk" style="--i:5">
+  <div class="cols thunk" style="--i:6">
     <h2>Links</h2>
     <ul class="shelf">
       {#each links?.cards ?? [] as c (c.url)}
@@ -151,7 +163,7 @@
     </ul>
   </div>
 
-  <div class="cols thunk" style="--i:6">
+  <div class="cols thunk" style="--i:7">
     <h2>Professional</h2>
     <ul class="shelf">
       {#each professional.filter((a: any) => a.label && a.url) as a (a.url)}
@@ -160,7 +172,7 @@
     </ul>
   </div>
 
-  <div class="cols thunk" style="--i:7">
+  <div class="cols thunk" style="--i:8">
     <h2>Identity</h2>
     <dl class="dl">
       <dt>DID</dt>
