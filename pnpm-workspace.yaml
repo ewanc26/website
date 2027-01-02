@@ -1,5 +1,6 @@
 allowBuilds:
   core-js: true
   esbuild: true
+  workerd: true
 minimumReleaseAgeExclude:
   - "@ewanc26/atproto@0.2.12 || 0.2.14"

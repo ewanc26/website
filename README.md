@@ -40,7 +40,7 @@ AT Protocol / configured DID
           ↓
 SvelteKit server-rendered pages
           ↓
-Vercel/public HTTP cache
+Cloudflare/public HTTP cache
           ↓
 Leaflet serialisation
           ↓
@@ -75,7 +75,7 @@ This keeps the site responsive without requiring every request to re-fetch the p
 
 ## Tech Stack
 
-- **Framework**: [SvelteKit](https://svelte.dev/docs/kit) (Svelte 5) and the Vercel adapter
+- **Framework**: [SvelteKit](https://svelte.dev/docs/kit) (Svelte 5) and the Cloudflare adapter
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS v4 reset plus the hand-written riso stylesheet ([src/styles/riso.css](src/styles/riso.css)); type is Archivo, Atkinson Hyperlegible Next, Pixelify Sans and JetBrains Mono via Fontsource
 - **Package Manager**: pnpm
@@ -83,7 +83,7 @@ This keeps the site responsive without requiring every request to re-fetch the p
 - **Document model**: Leaflet-compatible structured blocks
 - **Markdown**: MDAST-based processing
 - **Social**: AT Protocol SDK / Bluesky integration
-- **Deployment**: [Vercel](https://vercel.com/)
+- **Deployment**: [Cloudflare Workers](https://developers.cloudflare.com/workers/) through Workers Builds
 
 ## Project Structure
 
@@ -154,11 +154,17 @@ Other integrations may require additional environment variables. See the source 
 
 ## Deployment
 
-The project is configured for deployment on [Vercel](https://vercel.com/) (see [vercel.json](vercel.json)).
+The site runs as the `ewancroft-website` Cloudflare Worker, configured in
+[cloudflare.config.ts](cloudflare.config.ts). Workers Builds is connected to
+this repository: pushes to `main` build with `pnpm run build` and deploy with
+`pnpm exec cf deploy --prebuilt`, so merging a pull request publishes it.
+Public build variables are set on the Workers Builds trigger. The optional
+`GITHUB_TOKEN` stays a Worker secret, set outside the repository.
+
+A manual deploy, when needed, is:
 
 ```sh
-pnpm run build
-vercel
+pnpm run deploy
 ```
 
 ## Contributing

@@ -16,20 +16,22 @@
     "test:popfeed": "node --experimental-strip-types --test src/lib/services/atproto/popfeedShelves.test.ts",
     "test:profile-links": "node --experimental-strip-types --test src/lib/utils/profileLinkLabels.test.ts",
     "audit:site": "node scripts/audit-site.mjs",
-    "test:support": "node --experimental-strip-types --test src/lib/support-notice.test.ts"
+    "test:support": "node --experimental-strip-types --test src/lib/support-notice.test.ts",
+    "deploy": "pnpm run build && cf deploy --prebuilt"
   },
   "imports": {
     "#lib/*": "./src/lib/*"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
-    "@sveltejs/adapter-vercel": "^7.0.5",
+    "@sveltejs/adapter-cloudflare": "^10.1.0",
     "@sveltejs/kit": "^3.5.3",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@tailwindcss/vite": "^4.3.1",
     "@types/chroma-js": "^3.1.2",
     "@types/mdast": "^4.0.4",
     "@types/node": "^26.6.12",
+    "cf": "^1.4.0",
     "playwright": "^1.66.1",
     "prettier": "3.10.3",
     "prettier-plugin-svelte": "^4.2.0",
