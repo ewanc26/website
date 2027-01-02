@@ -11,7 +11,7 @@ pnpm install
 pnpm dev
 ```
 
-Node 24.x and pnpm match the rest of ewan's monorepo ([pkgs](https://github.com/ewanc26/pkgs)). CI runs on every push; Vercel deploys `main`.
+Node 24.x and pnpm match the rest of ewan's monorepo ([pkgs](https://github.com/ewanc26/pkgs)). CI runs on every push; Cloudflare Workers Builds deploys `main`, so merging publishes.
 
 ## Notes for this project
 
